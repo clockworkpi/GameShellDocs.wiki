@@ -5,7 +5,7 @@ Make a new .sh file in:
 
 and name that eg.:
 
-Galaga.sh
+`Galaga.sh`
 
 then edit that file and put this command line in:
 
