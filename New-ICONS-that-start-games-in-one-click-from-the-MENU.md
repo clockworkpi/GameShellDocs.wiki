@@ -8,6 +8,7 @@ and name that eg.:
 Galaga.sh
 
 then edit that file and put this command line in:
+
 `retroarch -L /home/cpi/.config/retroarch/cores/fb_alpha_libretro.so /home/cpi/games/MAME/galaga.zip`
 
 In my example I use the: fb_alpha_libretro.so core to play GALAGA so the first `/home/cpi/.config/retroarch/cores/fb_alpha_libretro.so` 
@@ -26,4 +27,6 @@ make an icon for the launch menu and place that in :
 
 Name it (in my example given): 
 `Galaga.png`
+
+
 
