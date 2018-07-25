@@ -1,7 +1,7 @@
 STEP 1:
 Make a new .sh file in:
 
-/home/cpi/apps/launcher/Menu/GameShell
+`/home/cpi/apps/launcher/Menu/GameShell`
 
 and name that eg.:
 
