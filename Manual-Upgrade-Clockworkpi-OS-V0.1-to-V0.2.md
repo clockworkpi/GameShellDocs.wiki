@@ -1,5 +1,3 @@
-# Manual Upgrade Clockworkpi OS V0.1 to V0.2
-
 This tutorial showes how to manually upgrade Clockworkpi OS V0.1 to V0.2.
 All instrutctions done by ssh login to GameShell.
 It's recommended to download into **/tmp** folder, and use **cpi** account with **sudo** to avoid user permission problems.
