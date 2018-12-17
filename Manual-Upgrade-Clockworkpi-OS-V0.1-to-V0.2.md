@@ -295,6 +295,4 @@ sed -i '/video_windowed_fullscreen/c\video_windowed_fullscreen = "true"'  ~/.con
 
 ## Reboot
 
-su
-
-do reboot
+sudo reboot
