@@ -288,7 +288,7 @@ mkdir ~/games/Love2D
 ### ~/.config/retroarch/retroarch.cfg
 
 ```
-sed -i '/video_fullscreen =/c\video_fullscreen = "false"' ~/.config/retroarch/retroarch.cfg
+sed -i '/video_fullscreen =/c\video_fullscreen = "true"' ~/.config/retroarch/retroarch.cfg
 sed -i '/video_windowed_fullscreen/c\video_windowed_fullscreen = "true"'  ~/.config/retroarch/retroarch.cfg
 ```
 
