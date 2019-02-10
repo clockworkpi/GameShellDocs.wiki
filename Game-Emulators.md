@@ -37,7 +37,7 @@ You can change BIOS folder `RetroArch -> Settings -> Directory -> System/BIOS`
 
 ---------
 
-## Emulators:
+## Emulators (tested with v0.2):
 
 ### NES (NESTOPIA)
 It's preinstalled with GameShell. Original `action.config`
