@@ -37,7 +37,7 @@ Now install emulationstation to /usr/local/bin/emulationstation, which will let 
 
 # Add EmulationStation to launcher
 ## Create entry
-Go to **/home/cpi/launcher/Menu/GameShell** and create a _XX_Emulationstation.sh_ file. Where XX is the number you want depending on the position in the launcher.
+Go to **/home/cpi/launcher/Menu/GameShell** and create a _XX_Emulationstation.sh_ file. Where _XX_ is the number you want depending on the position in the launcher.
 
 Just add `emulationstation` inside.
 
