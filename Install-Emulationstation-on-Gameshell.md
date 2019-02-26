@@ -44,6 +44,8 @@ Just add `emulationstation` inside.
 ## Add an icon
 Go to **/home/cpi/launcher/skin/default/Menu/GameShell** and add _Emulationstation.png_
 
+![](https://discourse-cdn-sjc2.com/standard17/uploads/clockworkpi/original/2X/c/c8ac99ee288a4bf15a1033e4906db5600220dad7.png)
+
 # Configuring
 ## Create es_systems.cfg
 
