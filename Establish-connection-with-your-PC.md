@@ -23,6 +23,9 @@ If you are on windows, please follow the [Petrakis's tutorial](https://forum.clo
 1. Download HoRNDIS driver from: https://joshuawise.com/horndis
 1. Once the GameShell connects with the USB cable, go to System Preferences -> Sharing and enable Internet Sharing to RNDIS.
 
+#### On Linux
+Follow this tutorial: https://forum.clockworkpi.com/t/usb-eth-connect-gameshell-to-linux-pc/1643
+
 ## Transfer files
 ### FTP Client
 1. Install a FTP client, for example, [FileZilla](https://filezilla-project.org/).
